@@ -1,0 +1,8 @@
+Django==4.2
+python-decouple==3.8        # for .env
+Pillow==10.0.0               # image handling (optional)
+django-ratelimit==4.0.0
+stripe==7.5.0
+reportlab==4.0.4             # PDF generation
+django-crispy-forms==2.0     # for nicer forms (optional)
+crispy-bootstrap5==0.7
